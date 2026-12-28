@@ -19,7 +19,7 @@ void bubbleSort(int arr[], int n) {
         }
     }
 }
-
+// It is used to print the array after sorting
 void printArray(int arr[], int n) {
     for (int i = 0; i < n; i++) {
         cout << arr[i] << " ";
@@ -30,7 +30,7 @@ void printArray(int arr[], int n) {
 int main() {
     int n = 5;
     int arr[] = {4, 1, 5, 2, 3};
-
+    // in main function we are calling the bubbleSort function and passing the array and its size as arguments. After sorting, we are printing the sorted array using the printArray function.
     bubbleSort(arr, n);
     printArray(arr, n); // Output: 1 2 3 4 5
 
